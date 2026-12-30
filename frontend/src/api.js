@@ -1,3 +1,3 @@
 import axios from 'axios';
-const api = axios.create({baseURL: import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/api', timeout: 120000});
+const api = axios.create({baseURL: import.meta.env.Vite_url || 'https://pandas-g2gy.onrender.com/api', timeout: 120000});
 export default api;
