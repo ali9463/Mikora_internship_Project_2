@@ -12,9 +12,9 @@ The application allows users to upload CSV datasets, execute Pandas operations, 
 
 ## Live Project
 
-**Live Website:** [Add Your Deployed Project Link Here]
+**Live Website:** [[Live Deployed Link](https://workspace-afeb.onrender.com/)]
 
-**GitHub Repository:** [Add Your GitHub Repository Link Here]
+**GitHub Repository:** [[Github Project Link](https://github.com/ali9463/Mikora_internship_Project_2)]
 
 ---
 
